@@ -1,4 +1,4 @@
-# I'm Not a Murderer (Ben Katil Değilim)
+# Ben Katil Değilim (I'm Not a Murderer)
 
 A story-driven first-person adventure set in Tarlabaşı, Istanbul, in the 2000s. It follows Engin, who wants to change his life and leave the old one behind.
 
