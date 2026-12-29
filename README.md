@@ -27,4 +27,4 @@ Unity 6 (6000.0.68f1), C#, Input System, URP, DOTween
 
 ## Team
 
-VonZy, Ltexe, HILEM, EfeCivan, Clondom and Egeca
+VonZy, Ltexe, HILEM, EfeCivan, Clondom and Egecan
